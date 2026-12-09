@@ -1,20 +1,20 @@
 {
-  "name": "pyjokes",
-  "package": "pyjokes",
-  "version": "1.0.0",
-  "title": "مكتبة pyjokes — مكتبة pyjokes للغة APL للغة APL",
-  "description": "مكتبة pyjokes للغة APL. كلمات عربية للغة APL تلف حزمة pyjokes.",
-  "entry": "pyjokes_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyjokes"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyjokes"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyjokes"
+ "name": "pyjokes",
+ "package": "pyjokes",
+ "version": "1.0.0",
+ "title": "مكتبة pyjokes للغة APL",
+ "description": "مكتبة pyjokes للغة APL. كلمات عربية للغة APL تلف حزمة pyjokes.",
+ "entry": "pyjokes_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyjokes"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyjokes"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyjokes"
 }
